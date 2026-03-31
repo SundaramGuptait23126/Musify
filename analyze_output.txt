@@ -1,0 +1,53 @@
+Analyzing musify...                                             
+
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\auth_provider.dart:16:9 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\auth_provider.dart:30:7 - avoid_print
+warning - Unused import: 'playlist_provider.dart' - musify_app\lib\providers\favorites_provider.dart:5:8 - unused_import
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\favorites_provider.dart:22:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\favorites_provider.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\favorites_provider.dart:46:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\favorites_provider.dart:50:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\favorites_provider.dart:51:7 - avoid_print
+warning - The '!' will have no effect because the receiver can't be null - musify_app\lib\providers\playlist_provider.dart:21:74 - unnecessary_non_null_assertion
+warning - The '!' will have no effect because the receiver can't be null - musify_app\lib\providers\playlist_provider.dart:31:52 - unnecessary_non_null_assertion
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\playlist_provider.dart:34:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\playlist_provider.dart:42:7 - avoid_print
+warning - Unused import: '../services/supabase_service.dart' - musify_app\lib\providers\recent_songs_provider.dart:3:8 - unused_import
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\recent_songs_provider.dart:20:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\providers\recent_songs_provider.dart:43:7 - avoid_print
+warning - Unused import: '../services/supabase_service.dart' - musify_app\lib\providers\user_provider.dart:4:8 - unused_import
+  error - A value of type 'String?' can't be assigned to a variable of type 'String' - musify_app\lib\providers\user_provider.dart:18:32 - invalid_assignment
+warning - Unused import: '../services/supabase_service.dart' - musify_app\lib\screens\home_screen.dart:6:8 - unused_import
+warning - Unused import: '../providers/auth_provider.dart' - musify_app\lib\screens\home_screen.dart:7:8 - unused_import
+warning - Unused import: '../models/song_model.dart' - musify_app\lib\screens\library_screen.dart:5:8 - unused_import
+warning - Unused import: 'package:supabase_flutter/supabase_flutter.dart' - musify_app\lib\screens\login_screen.dart:3:8 - unused_import
+warning - Unused import: '../services/auth_service.dart' - musify_app\lib\screens\login_screen.dart:5:8 - unused_import
+   info - Don't invoke 'print' in production code - musify_app\lib\screens\music_page.dart:44:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\screens\music_page.dart:85:7 - avoid_print
+warning - The declaration '_formatDuration' isn't referenced - musify_app\lib\screens\music_page.dart:317:10 - unused_element
+warning - Unused import: '../services/supabase_service.dart' - musify_app\lib\screens\player_screen.dart:10:8 - unused_import
+   info - Don't invoke 'print' in production code - musify_app\lib\screens\player_screen.dart:65:17 - avoid_print
+warning - Unused import: 'package:lucide_icons/lucide_icons.dart' - musify_app\lib\screens\playlist_detail_screen.dart:3:8 - unused_import
+warning - Unused import: '../models/song_model.dart' - musify_app\lib\screens\playlist_detail_screen.dart:4:8 - unused_import
+warning - Unused import: '../providers/playlist_provider.dart' - musify_app\lib\screens\profile_screen.dart:6:8 - unused_import
+warning - Unused import: '../providers/audio_provider.dart' - musify_app\lib\screens\profile_screen.dart:7:8 - unused_import
+warning - Unused import: '../providers/user_provider.dart' - musify_app\lib\screens\profile_screen.dart:8:8 - unused_import
+warning - Unused import: '../theme/app_theme.dart' - musify_app\lib\screens\root_screen.dart:4:8 - unused_import
+   info - Don't invoke 'print' in production code - musify_app\lib\screens\search_screen.dart:52:7 - avoid_print
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - musify_app\lib\screens\settings_screen.dart:33:15 - deprecated_member_use
+   info - Don't invoke 'print' in production code - musify_app\lib\services\auth_service.dart:39:9 - avoid_print
+warning - The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used - musify_app\lib\services\auth_service.dart:39:79 - invalid_null_aware_operator
+   info - Don't invoke 'print' in production code - musify_app\lib\services\auth_service.dart:62:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\auth_service.dart:74:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\auth_service.dart:76:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:53:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:69:11 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:132:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:197:7 - avoid_print
+   info - Don't invoke 'print' in production code - musify_app\lib\services\supabase_service.dart:220:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - musify_app\lib\widgets\mini_player.dart:43:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - musify_app\lib\widgets\mini_player.dart:47:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - musify_app\lib\widgets\mini_player.dart:67:55 - deprecated_member_use
+   info - Don't invoke 'print' in production code - musify_app\lib\widgets\song_card.dart:126:27 - avoid_print
+
